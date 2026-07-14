@@ -1,0 +1,78 @@
+# Project-management files not intended for the repository
+AGENTS.md
+feature_list.json
+PROGRESS.md
+init.sh
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python tooling and test artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+*.egg-info/
+
+# Python build artifacts
+build/
+dist/
+
+# Frontend dependencies and build output
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+tmp/
+temp/
+
+# Local runtime files
+celerybeat-schedule
+celerybeat.pid
+*.pid
+
+# Private uploaded documents and generated user data
+storage/uploads/
+uploads/
+uploaded_files/
+private_uploads/
+
+# Local database and service data
+*.sqlite
+*.sqlite3
+postgres-data/
+redis-data/
+
+# Local datasets and generated reports
+annual-financial-statements/
+reports/

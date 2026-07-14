@@ -1,0 +1,45 @@
+[
+  {
+    "id": "strong_total_assets",
+    "query": "What are the total assets?",
+    "records": [
+      {
+        "content": "Total assets were $42 million.",
+        "hybrid_score": 0.016,
+        "vector_score": 0.45,
+        "keyword_rank": 1
+      }
+    ],
+    "expected_sufficient": true,
+    "expected_reason": "financial_statement_direct_support",
+    "expected_answer_terms": ["total assets", "$42 million"]
+  },
+  {
+    "id": "broad_summary",
+    "query": "Summarize pdf",
+    "records": [
+      {
+        "content": "Revenue was $10 million. Total assets were $42 million.",
+        "hybrid_score": 0.016,
+        "vector_score": 0.25
+      }
+    ],
+    "expected_sufficient": true,
+    "expected_reason": "broad_summary",
+    "expected_answer_terms": ["revenue", "total assets"]
+  },
+  {
+    "id": "weak_unrelated",
+    "query": "What was revenue?",
+    "records": [
+      {
+        "content": "The lease footnote discusses office space.",
+        "hybrid_score": 0.01,
+        "vector_score": 0.1
+      }
+    ],
+    "expected_sufficient": false,
+    "expected_reason": "weak_evidence",
+    "expected_answer_terms": []
+  }
+]
