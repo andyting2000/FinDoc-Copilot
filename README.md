@@ -248,7 +248,6 @@ findoc-copilot/
 | Table Evidence Hit@5 | 0.824 |
 | Document Hit@5 | 1.000 |
 | Page Hit@5 | 0.600 |
-| Unsupported-metric safety | 1/1 |
 
 ## Security and Data Isolation
 
