@@ -4,13 +4,6 @@ FinDoc Copilot is an AI-assisted financial document analysis platform for upload
 
 It provides analytical assistance and does not replace professional accounting, audit, tax, legal, or investment advice.
 
-# Requirements
-
-- Python 3.11.9
-- Hugging Face API Key
-- PostgreSQL with the `pgvector` extension enabled (Docker)
-- Node.js (v18 or higher)
-
 ## Key Features
 
 - PDF annual-report upload with background processing through Redis and Celery.
